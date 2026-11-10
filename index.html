@@ -30,7 +30,7 @@
 
   /* Site header — mirrors byjunyoung.github.io */
   .site-nav {
-    display: flex; flex-direction: column; align-items: center; gap: 10px;
+    display: flex; flex-direction: column; align-items: center; gap: 8px;
     max-width: 1120px; margin: 0 auto; padding: 28px 24px 20px;
     border-bottom: 1px solid #d6d6d2; line-height: 1.65; color: #161616; position: relative;
   }
@@ -46,7 +46,7 @@
   .tools button {
     font-family: inherit; font-size: 11px; letter-spacing: 0.08em; text-transform: uppercase;
     color: #6b6b6b; background: #fff; border: 1px solid #d6d6d2; border-radius: 2px;
-    padding: 4px 10px; cursor: pointer;
+    padding: 4px 12px; cursor: pointer;
   }
   .tools button:hover { color: #161616; }
   .tools .seg { display: flex; }
@@ -54,6 +54,7 @@
   .tools .seg button:first-child { border-radius: 2px 0 0 2px; }
   .tools .seg button:last-child { border-radius: 0 2px 2px 0; margin-left: -1px; }
   .tools .seg button.active { background: #161616; color: #fff; border-color: #161616; }
+  :focus-visible { outline: 2px solid #161616; outline-offset: 2px; }
 
 
   /* Page */
