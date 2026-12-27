@@ -246,7 +246,7 @@
   .entry li { font-size: 8.7pt; line-height: 1.66; margin-bottom: 1.8mm; }
   #resume-ko .entry li { font-size: 9.8pt; line-height: 1.7; margin-bottom: 1.8mm; }
   .entry-meta { font-size: 8.3pt; }           #resume-ko .entry-meta { font-size: 8.6pt; }
-  .sidebar .section { margin-bottom: 3.8mm; } #resume-ko .sidebar .section { margin-bottom: 4.5mm; }
+  .sidebar .section { margin-bottom: 3.8mm; } #resume-ko .sidebar .section { margin-bottom: 3.8mm; }
   .sidebar .entry { margin-bottom: 2mm; }     #resume-ko .sidebar .entry { margin-bottom: 2.4mm; }
   .skill-group { margin-bottom: 2.4mm; }      #resume-ko .skill-group { margin-bottom: 2.8mm; }
   .skill-group-items { font-size: 8.3pt; line-height: 1.5; }
@@ -257,13 +257,21 @@
   #resume-ko .summary, #resume-ko .entry li, #resume-ko .skill-group-items, #resume-ko .entry-org, #resume-ko .entry-meta { word-break: keep-all; overflow-wrap: anywhere; }
 
   /* redistribute vertical space after shortening bullets */
-  #resume-ko .entry li { line-height: 1.78; margin-bottom: 4.8mm; }
-  #resume-ko .main-col .entry { margin-bottom: 10.5mm; }
-  #resume-ko .main-col .section { margin-bottom: 11mm; }
+  #resume-ko .entry li { line-height: 1.65; margin-bottom: 1.8mm; }
+  #resume-ko .main-col .entry { margin-bottom: 11mm; }
+  #resume-ko .main-col .section { margin-bottom: 13mm; }
   #resume-ko .summary { margin-bottom: 9mm; }
-  #resume-en .entry li { line-height: 1.72; margin-bottom: 3.2mm; }
-  #resume-en .main-col .entry { margin-bottom: 9mm; }
-  #resume-en .main-col .section { margin-bottom: 10mm; }
+  #resume-en .entry li { line-height: 1.65; margin-bottom: 1.8mm; }
+  #resume-en .main-col .entry { margin-bottom: 11mm; }
+  #resume-en .main-col .section { margin-bottom: 13mm; }
+  /* 본문 불릿을 좁힌 만큼 사이드바도 조여 두 열의 끝을 가깝게 (2026-12-27) */
+  .resume .sidebar .section { margin-bottom: 2.6mm; }
+  .resume .sidebar .entry { margin-bottom: 1.4mm; }
+  .resume .sidebar .entry:last-child { margin-bottom: 0; }
+  .resume .sidebar .skill-group { margin-bottom: 1.8mm; }
+  #resume-ko .sidebar .section { margin-bottom: 2.6mm; }
+  #resume-ko .sidebar .entry { margin-bottom: 1.4mm; }
+  #resume-ko .sidebar .skill-group { margin-bottom: 1.8mm; }
   #resume-en .summary { margin-bottom: 9mm; }
 </style>
 </head>
@@ -312,11 +320,11 @@
           <div class="entry-title">UX 파트 리드, (주)엑스와이지</div>
           <div class="entry-meta">로봇 디자인팀 · 서울, 대한민국 · 2025.08 – 현재</div>
           <ul>
-            <li>운영 콘솔 3종을 기획하고 프론트엔드까지 구현. 직접 제안한 본사 백오피스는 2개월 만에 오픈</li>
-            <li>로봇 카페 BarisBrew의 키오스크, 앱, LLM 음성 주문, 백오피스를 UX 팀과 설계. <span style='white-space:nowrap'>매장은 18곳에서 40곳으로 확대</span></li>
-            <li>컴포넌트 66종의 디자인 시스템 XDS 2.0을 공동 구축해 제품 3개의 코드에 적용</li>
-            <li>세미 휴머노이드 DEUX와 Storagy의 상태별 표정과 음성 기준을 세워 시연과 사옥 배송에 적용</li>
-            <li>기획·디자인용 AI 플러그인 product-skills를 만들어 오픈소스로 공개</li>
+            <li>로봇 카페의 상품, 레시피, 쿠폰을 관리하는 본사 백오피스를 제안하고, 기획부터 프론트엔드 구현까지 맡아 운영에 오픈</li>
+            <li>바리스타 로봇 BarisBrew의 픽업존, 키오스크, 앱, LLM 음성 주문을 UX 팀과 설계. 음성 주문은 성수 본점에서 시범 운영</li>
+            <li>배송 로봇 Storagy의 상태별 화면과 음성을 설계해 사옥 층간 배송에 적용</li>
+            <li>사옥의 로봇 5종과 설비 3종을 한 화면에서 보는 관제 웹을 설계하고 프론트엔드 구현</li>
+            <li>세미 휴머노이드 DEUX의 표정과 음성을 설계해 제품 영상과 시연에 적용</li>
           </ul>
         </div>
 
@@ -334,6 +342,7 @@
           <div class="entry-title">디자인 엔지니어, ZIBOT Inc.</div>
           <div class="entry-meta">캘리포니아, 미국 · 2018.02 – 2019.01</div>
           <ul>
+            <li>미국 시장의 로봇 52종을 조사하고 12종을 직접 써 보며 비교해 컨셉 방향 도출</li>
             <li>중국 본사 디자인팀과 미국 시장용 교육 로봇 컨셉을 개발해 CES 2019에 전시</li>
             <li>Arduino 프로토타입으로 컬러 코딩 기능 검증</li>
           </ul>
@@ -376,7 +385,7 @@
         </div>
         <div class="skill-group">
           <div class="skill-group-title">AI</div>
-          <div class="skill-group-items">Claude Code로 프론트엔드 구현, 플러그인 제작</div>
+          <div class="skill-group-items">Claude Code로 프론트엔드 구현, 오픈소스 플러그인 product-skills 제작</div>
         </div>
       </div>
 
@@ -467,11 +476,11 @@
           <div class="entry-title">UX Lead, XYZ Inc.</div>
           <div class="entry-meta">Robot Design Team · Seoul, South Korea · Aug 2025 – Present</div>
           <ul>
-            <li>Planned three operations consoles and built their front ends; the HQ back office I proposed launched in two months</li>
-            <li>Designed the BarisBrew robot café's kiosk, app, LLM voice ordering, and back office with the UX team; stores grew from 18 to 40</li>
-            <li>Co-built XDS 2.0, a 66-component design system adopted in the code of 3 products</li>
-            <li>Set state-based expression and voice guidelines for the semi-humanoid DEUX and the Storagy delivery robot, used in demos and office deliveries</li>
-            <li>Created product-skills, an open-source AI plugin for planning and design work</li>
+            <li>Proposed the HQ back office for robot café products, recipes, and coupons; led planning, design, and front end through launch</li>
+            <li>Designed the pickup zone, kiosk, app, and LLM voice ordering of the BarisBrew barista robot with the UX team; piloted voice ordering at the Seongsu flagship</li>
+            <li>Designed state-based screens and voice for Storagy, a robot delivering across floors at HQ</li>
+            <li>Designed a console monitoring 5 robot and 3 equipment types at HQ and built its front end</li>
+            <li>Designed the expressions and voice of the semi-humanoid DEUX, used in its film and demos</li>
           </ul>
         </div>
 
@@ -489,6 +498,7 @@
           <div class="entry-title">Design Engineer, ZIBOT Inc.</div>
           <div class="entry-meta">California, United States · Feb 2018 – Jan 2019</div>
           <ul>
+            <li>Surveyed 52 robots on the U.S. market and tested 12 hands-on to set the concept direction</li>
             <li>Created a U.S.-market educational robot concept with China HQ, shown at CES 2019</li>
             <li>Validated the color-coding function with an Arduino prototype</li>
           </ul>
@@ -530,7 +540,7 @@
         </div>
         <div class="skill-group">
           <div class="skill-group-title">AI</div>
-          <div class="skill-group-items">Front-end development and plugin building with Claude Code</div>
+          <div class="skill-group-items">Front-end development with Claude Code; creator of product-skills, an open-source plugin</div>
         </div>
       </div>
 
